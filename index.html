@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Dogestar | $SIRIUS</title>
+  <meta name="description" content="In 2021, Vlad called Sirius the Dogestar. We found a star visible from his hometown and registered it. The lore is written in the stars.">
+  <meta name="theme-color" content="#050810">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="The Dogestar | $SIRIUS">
+  <meta property="og:description" content="In 2021, Vlad called Sirius the Dogestar. We found a star visible from his hometown and registered it. The lore is written in the stars.">
+  <meta property="og:image" content="assets/banner.jpg">
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="The Dogestar | $SIRIUS">
+  <meta name="twitter:description" content="In 2021, Vlad called Sirius the Dogestar. We found a star visible from his hometown and registered it. The lore is written in the stars.">
+  <meta name="twitter:image" content="assets/banner.jpg">
+
+  <link rel="icon" type="image/jpeg" href="assets/logo.jpg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Custom cursor (desktop) -->
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+
+  <!-- Mouse glow -->
+  <div class="mouse-glow" aria-hidden="true"></div>
+
+  <!-- Page load overlay -->
+  <div class="page-loader" aria-hidden="true"></div>
+
+  <!-- ========== NAVBAR ========== -->
+  <header class="navbar" id="navbar">
+    <nav class="nav-inner" aria-label="Main navigation">
+      <a href="#" class="nav-brand">
+        <img src="assets/logo.jpg" alt="The Dogestar logo" class="nav-logo" width="40" height="40" decoding="async">
+        <span class="nav-brand-text">
+          <span class="nav-title">THE DOGESTAR</span>
+          <span class="nav-ticker">$SIRIUS</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#lore" class="nav-link">Lore</a></li>
+        <li><a href="#star" class="nav-link">The Star</a></li>
+        <li><a href="#community" class="nav-link">Community</a></li>
+        <li><a href="https://dexscreener.com/robinhood/0xComingSoon" class="nav-link" target="_blank" rel="noopener noreferrer">Chart</a></li>
+        <li>
+          <a href="https://app.uniswap.org/swap?chain=robinhood&inputCurrency=NATIVE&outputCurrency=0xComingSoon" class="btn btn-primary btn-sm nav-buy" target="_blank" rel="noopener noreferrer">
+            Buy $SIRIUS
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="hero">
+      <canvas class="starfield-canvas" id="starfieldCanvas" aria-hidden="true"></canvas>
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="hero-grid" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <div class="hero-text">
+          <p class="hero-eyebrow load-item">THE STAR VLAD CALLED THE DOGESTAR</p>
+          <h1 class="hero-headline load-item">THE DOGESTAR</h1>
+          <p class="hero-ticker load-item">$SIRIUS</p>
+          <p class="hero-support load-item">
+            In 2021, Vlad called Sirius the &ldquo;Dogestar.&rdquo;<br>
+            So we found a star visible from his hometown&mdash;and registered it.
+          </p>
+          <p class="hero-closing load-item">The lore is written in the stars.</p>
+
+          <div class="hero-ctas load-item">
+            <a href="https://app.uniswap.org/swap?chain=robinhood&inputCurrency=NATIVE&outputCurrency=0xComingSoon" class="btn btn-primary btn-magnetic" target="_blank" rel="noopener noreferrer">Buy $SIRIUS</a>
+            <a href="https://dexscreener.com/robinhood/0xComingSoon" class="btn btn-secondary btn-magnetic" target="_blank" rel="noopener noreferrer">View Chart</a>
+            <a href="https://x.com/SiriusOnHood" class="btn btn-ghost btn-magnetic" target="_blank" rel="noopener noreferrer">Follow on X</a>
+          </div>
+
+          <div class="hero-badge load-item">
+            <span class="badge-dot"></span>
+            Robinhood Chain
+          </div>
+        </div>
+
+        <div class="hero-visual load-item" id="heroVisual">
+          <div class="hero-visual-glow" aria-hidden="true"></div>
+          <img
+            src="assets/logo.jpg"
+            alt="The Dogestar — glowing Shiba Inu star"
+            class="hero-image float"
+            width="480"
+            height="480"
+            decoding="async"
+            fetchpriority="high"
+          >
+        </div>
+      </div>
+
+      <div class="hero-scroll-hint" aria-hidden="true">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ========== LORE ========== -->
+    <section class="section lore" id="lore">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-label">ORIGIN STORY</span>
+          <h2 class="section-title">THE LORE</h2>
+        </header>
+
+        <div class="lore-timeline">
+          <article class="lore-step reveal">
+            <span class="lore-index" data-index="01">01</span>
+            <h3 class="lore-step-title">VLAD SAID IT</h3>
+            <p class="lore-step-text">In 2021, Vlad called Sirius the &ldquo;Dogestar.&rdquo;</p>
+          </article>
+
+          <div class="lore-trail reveal" aria-hidden="true">
+            <span class="trail-star">✦</span>
+            <span class="trail-line"></span>
+            <span class="trail-star">✦</span>
+          </div>
+
+          <article class="lore-step reveal">
+            <span class="lore-index" data-index="02">02</span>
+            <h3 class="lore-step-title">WE FOUND IT</h3>
+            <p class="lore-step-text">We found a star visible from Vlad&rsquo;s hometown.</p>
+          </article>
+
+          <div class="lore-trail reveal" aria-hidden="true">
+            <span class="trail-star">✦</span>
+            <span class="trail-line"></span>
+            <span class="trail-star">✦</span>
+          </div>
+
+          <article class="lore-step reveal">
+            <span class="lore-index" data-index="03">03</span>
+            <h3 class="lore-step-title">WE NAMED IT</h3>
+            <p class="lore-step-text">We registered it as The Dogestar.</p>
+          </article>
+
+          <div class="lore-trail reveal" aria-hidden="true">
+            <span class="trail-star">✦</span>
+            <span class="trail-line"></span>
+            <span class="trail-star">✦</span>
+          </div>
+
+          <article class="lore-step lore-step-final reveal-scale">
+            <span class="lore-index" data-index="04">04</span>
+            <h3 class="lore-step-title">THE DOGESTAR WAS BORN</h3>
+            <p class="lore-emphasis">MEME LORE, NOW LITERALLY WRITTEN IN THE STARS.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== MARQUEE ========== -->
+    <div class="marquee-wrap" aria-hidden="true">
+      <div class="marquee">
+        <div class="marquee-track">
+          <div class="marquee-group">
+            <span class="marquee-text marquee-outline">THE LORE IS LITERALLY WRITTEN IN THE STARS ✦</span>
+            <span class="marquee-text marquee-solid">THE LORE IS LITERALLY WRITTEN IN THE STARS ✦</span>
+          </div>
+          <div class="marquee-group" aria-hidden="true">
+            <span class="marquee-text marquee-outline">THE LORE IS LITERALLY WRITTEN IN THE STARS ✦</span>
+            <span class="marquee-text marquee-solid">THE LORE IS LITERALLY WRITTEN IN THE STARS ✦</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ========== THE STAR ========== -->
+    <section class="section star-registry" id="star">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-label">ASTRONOMICAL REGISTRY</span>
+          <h2 class="section-title">THE STAR</h2>
+        </header>
+
+        <div class="registry-layout">
+          <div class="registry-display reveal-left">
+            <div class="registry-radar" id="registryRadar">
+              <div class="registry-orbit registry-orbit-1" aria-hidden="true"></div>
+              <div class="registry-orbit registry-orbit-2" aria-hidden="true"></div>
+              <div class="registry-orbit registry-orbit-3" aria-hidden="true"></div>
+              <div class="registry-grid" aria-hidden="true"></div>
+              <div class="registry-sweep" aria-hidden="true"></div>
+
+              <div class="registry-star-core">
+                <div class="registry-star-glow" aria-hidden="true"></div>
+                <span class="registry-star-label">THE DOGESTAR</span>
+                <span class="registry-star-name">SIRIUS</span>
+              </div>
+
+              <!-- Decorative coordinate ticks (no invented values) -->
+              <div class="registry-markers" aria-hidden="true">
+                <span class="registry-marker registry-marker-n">N</span>
+                <span class="registry-marker registry-marker-e">E</span>
+                <span class="registry-marker registry-marker-s">S</span>
+                <span class="registry-marker registry-marker-w">W</span>
+              </div>
+            </div>
+
+            <div class="registry-data reveal">
+              <div class="registry-data-row">
+                <span class="registry-data-label">Constellation</span>
+                <span class="registry-data-value">Bootes (Herdsman)</span>
+              </div>
+              <div class="registry-data-row">
+                <span class="registry-data-label">Declination</span>
+                <span class="registry-data-value mono">7.7709&deg;</span>
+              </div>
+              <div class="registry-data-row">
+                <span class="registry-data-label">Right Ascension</span>
+                <span class="registry-data-value mono">13h 47m 57.77s</span>
+              </div>
+              <div class="registry-data-row">
+                <span class="registry-data-label">Magnitude</span>
+                <span class="registry-data-value mono">16.32 mag</span>
+              </div>
+              <div class="registry-data-row">
+                <span class="registry-data-label">UCAC3 Identifier</span>
+                <span class="registry-data-value mono">85197655</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="registry-proof reveal-right">
+            <header class="proof-header">
+              <span class="section-label">VERIFIED</span>
+              <h3 class="proof-title">PROOF IN THE SKY</h3>
+              <p class="proof-desc">A star visible from Vlad&rsquo;s hometown was registered as The Dogestar.</p>
+            </header>
+
+            <button class="proof-card float" id="proofCard" aria-label="View registration proof — click to enlarge">
+              <div class="proof-card-inner">
+                <img
+                  src="assets/banner.jpg"
+                  alt="The Dogestar registration proof — Vlad's tweet, star registry certificate, and project banner"
+                  class="proof-image"
+                  loading="lazy"
+                  decoding="async"
+                  width="1200"
+                  height="630"
+                >
+                <span class="proof-zoom-hint">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.5"/>
+                    <path d="M20 20L16 16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    <path d="M11 8V14M8 11H14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                  </svg>
+                  Click to enlarge
+                </span>
+              </div>
+            </button>
+
+            <p class="proof-meta reveal">
+              Named on <span class="mono">August 30, 2026</span> &middot; Named by <span class="mono">Sirius On Robinhood</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== WHY SIRIUS ========== -->
+    <section class="section why" id="why">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-label">MEME NATIVE</span>
+          <h2 class="section-title">WHY $SIRIUS?</h2>
+        </header>
+
+        <div class="cards-grid">
+          <article class="card reveal">
+            <span class="card-icon" aria-hidden="true">✦</span>
+            <h3 class="card-title">CALLED THE DOGESTAR</h3>
+            <p class="card-text">Vlad gave the meme its name.</p>
+          </article>
+          <article class="card reveal">
+            <span class="card-icon" aria-hidden="true">◎</span>
+            <h3 class="card-title">VISIBLE FROM HOME</h3>
+            <p class="card-text">The star was chosen because it can be seen from Vlad&rsquo;s hometown.</p>
+          </article>
+          <article class="card reveal">
+            <span class="card-icon" aria-hidden="true">◈</span>
+            <h3 class="card-title">REGISTERED</h3>
+            <p class="card-text">The meme escaped the timeline and entered the sky.</p>
+          </article>
+          <article class="card reveal">
+            <span class="card-icon" aria-hidden="true">↑</span>
+            <h3 class="card-title">FOREVER UP</h3>
+            <p class="card-text">Charts come and go. Stars keep shining.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== COMMUNITY ========== -->
+    <section class="section community" id="community">
+      <div class="community-particles" id="communityParticles" aria-hidden="true"></div>
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-label">CONSTELLATION</span>
+          <h2 class="section-title">JOIN THE CONSTELLATION</h2>
+          <p class="section-desc reveal">
+            The Dogestar is already in the sky.<br>
+            Now the community takes it everywhere else.
+          </p>
+        </header>
+
+        <div class="community-ctas reveal-scale">
+          <a href="https://x.com/SiriusOnHood" class="btn btn-primary btn-magnetic btn-lg" target="_blank" rel="noopener noreferrer">Follow on X</a>
+          <a href="https://dexscreener.com/robinhood/0xComingSoon" class="btn btn-secondary btn-magnetic btn-lg" target="_blank" rel="noopener noreferrer">View Chart</a>
+          <a href="https://app.uniswap.org/swap?chain=robinhood&inputCurrency=NATIVE&outputCurrency=0xComingSoon" class="btn btn-ghost btn-magnetic btn-lg" target="_blank" rel="noopener noreferrer">Buy $SIRIUS</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== FINAL CTA ========== -->
+    <section class="section final-cta" id="finalCta">
+      <div class="final-star" id="finalStar" aria-hidden="true">
+        <div class="final-star-core"></div>
+        <div class="final-star-rays"></div>
+      </div>
+      <div class="container final-cta-inner">
+        <h2 class="final-headline reveal">
+          <span class="final-line">LOOK UP.</span>
+          <span class="final-line">THE DOGESTAR IS ALREADY THERE.</span>
+        </h2>
+        <p class="final-ticker reveal">$SIRIUS</p>
+        <div class="final-buttons reveal">
+          <a href="https://app.uniswap.org/swap?chain=robinhood&inputCurrency=NATIVE&outputCurrency=0xComingSoon" class="btn btn-primary btn-magnetic btn-xl" target="_blank" rel="noopener noreferrer">Buy $SIRIUS</a>
+          <a href="https://x.com/SiriusOnHood" class="btn btn-secondary btn-magnetic btn-xl" target="_blank" rel="noopener noreferrer">Join X</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo.jpg" alt="The Dogestar" class="footer-logo" width="48" height="48" loading="lazy" decoding="async">
+        <div>
+          <span class="footer-title">THE DOGESTAR</span>
+          <span class="footer-ticker">$SIRIUS</span>
+          <span class="footer-chain">Robinhood Chain</span>
+        </div>
+      </div>
+
+      <nav class="footer-links" aria-label="Footer links">
+        <a href="https://x.com/SiriusOnHood" target="_blank" rel="noopener noreferrer">X</a>
+        <a href="https://dexscreener.com/robinhood/0xComingSoon" target="_blank" rel="noopener noreferrer">Chart</a>
+        <a href="https://app.uniswap.org/swap?chain=robinhood&inputCurrency=NATIVE&outputCurrency=0xComingSoon" target="_blank" rel="noopener noreferrer">Buy</a>
+      </nav>
+
+      <p class="footer-disclaimer">
+        $SIRIUS is a meme token. Nothing on this website is financial advice. Always do your own research.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Registration proof image" hidden>
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close lightbox">&times;</button>
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+    <div class="lightbox-content">
+      <img src="" alt="The Dogestar registration proof" class="lightbox-image" id="lightboxImage">
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
