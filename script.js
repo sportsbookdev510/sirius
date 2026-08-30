@@ -184,7 +184,9 @@
           twinkleSpeed,
           twinkleOffset: Math.random() * Math.PI * 2,
           parallaxFactor: size < 1 ? 0.02 : size < 2 ? 0.04 : 0.06,
-          color: Math.random() > 0.85 ? '#4dd4ff' : '#ffffff'
+          color: Math.random() > 0.7
+            ? (Math.random() > 0.5 ? '#f0b429' : '#a8d4ff')
+            : '#ffffff'
         });
       }
     }
@@ -243,7 +245,14 @@
           ctx.beginPath();
           ctx.arc(x, y, star.size * 3, 0, Math.PI * 2);
           const gradient = ctx.createRadialGradient(x, y, 0, x, y, star.size * 3);
-          gradient.addColorStop(0, star.color === '#4dd4ff' ? 'rgba(77,212,255,0.3)' : 'rgba(255,255,255,0.15)');
+          gradient.addColorStop(
+            0,
+            star.color === '#f0b429'
+              ? 'rgba(240,180,41,0.35)'
+              : star.color === '#a8d4ff'
+                ? 'rgba(168,212,255,0.3)'
+                : 'rgba(255,255,255,0.15)'
+          );
           gradient.addColorStop(1, 'transparent');
           ctx.fillStyle = gradient;
           ctx.globalAlpha = star.opacity * 0.5;
@@ -326,18 +335,22 @@
       const heroVisual = document.getElementById('heroVisual');
       const heroGlow = document.querySelector('.hero-glow');
       const heroHeadline = document.querySelector('.hero-headline');
+      const aurora = document.querySelector('.hero-aurora');
 
-      const moveX = state.parallaxX * 15;
-      const moveY = state.parallaxY * 15;
+      const moveX = state.parallaxX * 22;
+      const moveY = state.parallaxY * 18;
 
       if (heroVisual) {
-        heroVisual.style.transform = `translate(${moveX * 0.5}px, ${moveY * 0.5}px)`;
+        heroVisual.style.transform = `translate(calc(-50% + ${moveX * 0.55}px), calc(-50% + ${moveY * 0.55}px))`;
       }
       if (heroGlow) {
         heroGlow.style.transform = `translate(calc(-50% + ${moveX}px), calc(-50% + ${moveY}px))`;
       }
       if (heroHeadline) {
-        heroHeadline.style.transform = `translate(${moveX * -0.15}px, ${moveY * -0.15}px)`;
+        heroHeadline.style.transform = `translate(${moveX * -0.2}px, ${moveY * -0.2}px)`;
+      }
+      if (aurora) {
+        aurora.style.transform = `translate(${moveX * -0.35}px, ${moveY * -0.25}px)`;
       }
     }
 
@@ -536,7 +549,7 @@
       particle.style.animationDuration = Math.random() * 6 + 6 + 's';
 
       if (Math.random() > 0.7) {
-        particle.style.background = '#00c805';
+        particle.style.background = Math.random() > 0.5 ? '#f0b429' : '#a8d4ff';
       }
 
       container.appendChild(particle);
